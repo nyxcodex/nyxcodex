@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Nyx</h1>
+<h1 align="center">Hi, I'm Dishita</h1>
 
 <h3 align="center">Full-Stack Developer | Java & DSA | Cloud Enthusiast</h3>
 
@@ -11,7 +11,6 @@
 * 🚀 Building full-stack applications with the **MERN stack**
 * ☁️ Exploring **Cloud Computing & Generative AI**
 * 🧠 Progressed to round 2 of  **BharatAcademix CodeQuest Hackathon**
-* ⭐ **2★ CodeChef** | Max Rating **1528**
 * 🏆 **Top 8%** — Google Cloud Arcade Program 2026
 
 ---
