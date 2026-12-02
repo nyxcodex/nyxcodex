@@ -1,3 +1,4 @@
+
 <h1 align="center">Hi, I'm Dishita</h1>
 
 <h3 align="center">Full-Stack Developer | Java & DSA | Cloud Enthusiast</h3>
@@ -8,10 +9,10 @@
 
 <img align="right" alt="Coding" width="120" height="120" src="./assets/nyxcodexanimation.gif">
 
-* 🚀 Building full-stack applications with the **MERN stack**
-* ☁️ Exploring **Cloud Computing & Generative AI**
-* 🧠 Progressed to round 2 of  **BharatAcademix CodeQuest Hackathon**
-* 🏆 **Top 8%** — Google Cloud Arcade Program 2026
+- 🚀 Building full-stack applications with the **MERN stack**
+- ☁️ Exploring **Cloud Computing & Generative AI**
+- 🧠 Progressed to Round 2 of **BharatAcademix CodeQuest Hackathon**
+- 🏆 Participated in **Google Cloud Arcade Program 2026**
 
 ---
 
@@ -24,6 +25,9 @@
   <a href="https://github.com/nyxcodex" target="_blank">
     <img src="https://skillicons.dev/icons?i=github" width="40" />
   </a>
+  <a href="https://portfolio-flax-ten-30.vercel.app/" target="_blank">
+  <img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/globe.svg" width="40" />
+  </a>
 </p>
 
 ---
@@ -35,42 +39,64 @@
 ### 💻 Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,c,html,css" />
+  <img src="https://skillicons.dev/icons?i=java,python,c,js,html,css" />
 </p>
 
 ### 🌐 Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind" />
+  <img src="https://skillicons.dev/icons?i=react,redux,tailwind" />
 </p>
 
-### ⚙️ Backend
+### ⚙️ Backend & ORM
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,prisma" />
 </p>
 
 ### 🗄️ Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql" />
 </p>
 
-### ☁️ Cloud & Tools
+### ☁️ Cloud Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp" />
+</p>
+
+### 🔧 Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
+</p>
+
+### 🤖 Other Skills
+
+<p>
+  <img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/REST%20API%20Design-00897B?style=for-the-badge" />
 </p>
 
 </div>
 
-## 📊 GitHub Stats 
+---
+
+
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.vercel.app?user=nyxcodex&theme=tokyonight)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=nyxcodex&theme=tokyonight)](https://git.io/streak-stats)
 
 </div>
+
+
+
+---
 
 ## 🐍 Contribution Graph
 
