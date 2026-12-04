@@ -11,7 +11,7 @@
 
 - 🚀 Building full-stack applications with the **MERN stack**
 - ☁️ Exploring **Cloud Computing & Generative AI**
-- 🧠 Progressed to Round 2 of **BharatAcademix CodeQuest Hackathon**
+- 🧠 Cleared the Internal Round of of **SIH 2026**
 - 🏆 Participated in **Google Cloud Arcade Program 2026**
 
 ---
